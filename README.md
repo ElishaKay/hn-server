@@ -4,6 +4,10 @@ A Model Context Protocol (MCP) server that provides tools for fetching stories f
 
 <a href="https://glama.ai/mcp/servers/oge85xl22f"><img width="380" height="200" src="https://glama.ai/mcp/servers/oge85xl22f/badge" alt="Hacker News MCP server" /></a>
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/pskill9-hn-server).
+
 ## Features
 
 - Fetch different types of stories (top, new, ask, show, jobs)
